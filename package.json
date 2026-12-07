@@ -33,7 +33,7 @@
   },
   "dependencies": {
     "jsdom": "31.0.1",
-    "html-validate": "11.23.0",
+    "html-validate": "11.25.0",
     "@sitespeed.io/plugin": "1.0.2"
   },
   "scripts": {
