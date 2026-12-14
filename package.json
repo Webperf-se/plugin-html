@@ -32,7 +32,7 @@
     "serve-handler": "6.1.8"
   },
   "dependencies": {
-    "jsdom": "31.0.1",
+    "jsdom": "31.2.0",
     "html-validate": "11.25.0",
     "@sitespeed.io/plugin": "1.0.2"
   },
